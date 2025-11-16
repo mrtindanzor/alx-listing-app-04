@@ -2,8 +2,8 @@
 import Head from "next/head";
 import Image from "next/image";
 import Card from "../components/common/Card";
-import Pill from "../components/ui/Pill";
-import { SAMPLE_LISTINGS, HERO_BG, FILTERS } from "../constants";
+
+import { FILTERS, HERO_BG, SAMPLE_LISTINGS } from "../constants";
 
 export default function Home() {
   return (
@@ -13,7 +13,6 @@ export default function Home() {
       </Head>
 
       <main className="flex flex-col">
-
         {/* Hero Section */}
         <section className="relative w-full h-[500px]">
           <Image

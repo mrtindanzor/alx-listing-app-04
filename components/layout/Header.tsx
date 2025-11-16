@@ -1,16 +1,21 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const accommodations = ["Rooms", "Mansion", "Countryside", "Villas", "Apartments"];
+const accommodations = [
+  "Rooms",
+  "Mansion",
+  "Countryside",
+  "Villas",
+  "Apartments",
+];
 
 const Header: React.FC = () => {
   return (
     <header className="bg-white shadow-md sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          
           {/* Logo */}
-          <div className="flex-shrink-0">
+          <div className="shrink-0">
             <Link href="/">
               <a className="flex items-center">
                 <Image
@@ -19,7 +24,9 @@ const Header: React.FC = () => {
                   width={40}
                   height={40}
                 />
-                <span className="ml-2 text-xl font-bold text-gray-800">StayFinder</span>
+                <span className="ml-2 text-xl font-bold text-gray-800">
+                  StayFinder
+                </span>
               </a>
             </Link>
           </div>
@@ -36,7 +43,9 @@ const Header: React.FC = () => {
           {/* Sign In / Sign Up */}
           <div className="flex items-center space-x-4">
             <Link href="/signin">
-              <a className="text-gray-700 hover:text-blue-500 font-medium">Sign In</a>
+              <a className="text-gray-700 hover:text-blue-500 font-medium">
+                Sign In
+              </a>
             </Link>
             <Link href="/signup">
               <a className="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 font-medium">

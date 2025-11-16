@@ -16,8 +16,7 @@ export const SAMPLE_LISTINGS = [
     price: 120,
   },
 ];
-/////////////
-/////////
+
 export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   {
     name: "Villa Ocean Breeze",

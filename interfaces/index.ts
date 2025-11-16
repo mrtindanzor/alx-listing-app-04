@@ -11,14 +11,14 @@ export interface ButtonProps {
   variant?: "primary" | "secondary";
 }
 
-interface Offers {
+interface OffersProps {
   bed: string;
   shower: string;
   occupants: string;
 }
 
-// Define the address structure
-interface Address {
+
+interface AddressProps {
   state: string;
   city: string;
   country: string;
@@ -26,11 +26,11 @@ interface Address {
 
 export interface PropertyProps {
   name: string;
-  address: Address;
+  address: AddressProps;
   rating: number;
   category: string[];
   price: number;
-  offers: Offers;
+  offers: OffersProps;
   image: string;
   discount: string;
 }
