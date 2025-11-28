@@ -16,18 +16,16 @@ const Header: React.FC = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="shrink-0">
-            <Link href="/">
-              <a className="flex items-center">
-                <Image
-                  src="/logo.png" // Replace with your logo path
-                  alt="Logo"
-                  width={40}
-                  height={40}
-                />
-                <span className="ml-2 text-xl font-bold text-gray-800">
-                  StayFinder
-                </span>
-              </a>
+            <Link href="/" className="flex items-center">
+              <Image
+                src="/logo.png" // Replace with your logo path
+                alt="Logo"
+                width={40}
+                height={40}
+              />
+              <span className="ml-2 text-xl font-bold text-gray-800">
+                StayFinder
+              </span>
             </Link>
           </div>
 
@@ -42,15 +40,17 @@ const Header: React.FC = () => {
 
           {/* Sign In / Sign Up */}
           <div className="flex items-center space-x-4">
-            <Link href="/signin">
-              <a className="text-gray-700 hover:text-blue-500 font-medium">
-                Sign In
-              </a>
+            <Link
+              href="/signin"
+              className="text-gray-700 hover:text-blue-500 font-medium"
+            >
+              Sign In
             </Link>
-            <Link href="/signup">
-              <a className="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 font-medium">
-                Sign Up
-              </a>
+            <Link
+              href="/signup"
+              className="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 font-medium"
+            >
+              Sign Up
             </Link>
           </div>
         </div>
@@ -58,10 +58,12 @@ const Header: React.FC = () => {
         {/* Types of Accommodation */}
         <nav className="mt-2 flex space-x-4 overflow-x-auto py-2">
           {accommodations.map((type) => (
-            <Link key={type} href={`/accommodation/${type.toLowerCase()}`}>
-              <a className="px-3 py-1 rounded-full bg-gray-100 hover:bg-blue-100 text-gray-700 whitespace-nowrap">
-                {type}
-              </a>
+            <Link
+              key={type}
+              href={`/accommodation/${type.toLowerCase()}`}
+              className="px-3 py-1 rounded-full bg-gray-100 hover:bg-blue-100 text-gray-700 whitespace-nowrap"
+            >
+              {type}
             </Link>
           ))}
         </nav>

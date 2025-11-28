@@ -1,14 +1,13 @@
 // components/layout/Footer.tsx
-import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import React from "react";
 
 const Footer: React.FC = () => {
   return (
     <footer className="bg-gray-900 text-gray-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
-          
           {/* Logo */}
           <div className="flex items-center space-x-2">
             <Image src="/logo.png" alt="Logo" width={40} height={40} />
@@ -17,17 +16,17 @@ const Footer: React.FC = () => {
 
           {/* Navigation Links */}
           <div className="flex flex-col sm:flex-row gap-4 sm:gap-8">
-            <Link href="/about">
-              <a className="hover:text-blue-400">About</a>
+            <Link href="/about" className="hover:text-blue-400">
+              About
             </Link>
-            <Link href="/services">
-              <a className="hover:text-blue-400">Services</a>
+            <Link href="/services" className="hover:text-blue-400">
+              Services
             </Link>
-            <Link href="/contact">
-              <a className="hover:text-blue-400">Contact</a>
+            <Link href="/contact" className="hover:text-blue-400">
+              Contact
             </Link>
-            <Link href="/privacy">
-              <a className="hover:text-blue-400">Privacy Policy</a>
+            <Link href="/privacy" className="hover:text-blue-400">
+              Privacy Policy
             </Link>
           </div>
 

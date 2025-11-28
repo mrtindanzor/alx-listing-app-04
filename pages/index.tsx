@@ -3,7 +3,8 @@ import Head from "next/head";
 import Image from "next/image";
 import Card from "../components/common/Card";
 
-import { FILTERS, HERO_BG, SAMPLE_LISTINGS } from "../constants";
+import Pill from "@/components/pill";
+import { FILTERS, HERO_BG, PROPERTYLISTINGSAMPLE } from "../constants";
 
 export default function Home() {
   return (
@@ -13,12 +14,12 @@ export default function Home() {
       </Head>
 
       <main className="flex flex-col">
-        {/* Hero Section */}
         <section className="relative w-full h-[500px]">
           <Image
             src={HERO_BG}
             alt="Hero Background"
             layout="fill"
+            fill
             objectFit="cover"
             className="brightness-75"
           />
@@ -32,7 +33,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Filter Section */}
         <section className="mt-8 px-4 sm:px-8">
           <div className="flex flex-wrap gap-3 justify-center">
             {FILTERS.map((filter) => (
@@ -47,7 +47,7 @@ export default function Home() {
             Explore Amazing Places
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-            {SAMPLE_LISTINGS.map((listing, index) => (
+            {PROPERTYLISTINGSAMPLE.map((listing, index) => (
               <Card key={index} {...listing} />
             ))}
           </div>

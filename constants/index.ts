@@ -33,7 +33,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "4-6"
     },
-    image: "https://example.com/image1.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsGGJO2OVW3bTRpjQZk9FR6YMn64e6N_tg2g&s",
     discount: ""
   },
   {
@@ -51,7 +51,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "2",
       occupants: "5-7"
     },
-    image: "https://example.com/image2.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdwSEUbQrpwY63uLruCuFzarnOW3Pa5NGNUw&s",
     discount: "30"
   },
   {
@@ -69,7 +69,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "1",
       occupants: "2-3"
     },
-    image: "https://example.com/image3.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjHD7VdsC3kRtB2UoYJV0shx7jzmKYuONsSg&s",
     discount: ""
   },
   {
@@ -87,7 +87,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "2",
       occupants: "2-4"
     },
-    image: "https://example.com/image4.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAD09U8Hv-lf3EWBWnvCFKHifittXLfaRyew&s",
     discount: "15"
   },
   {
@@ -105,7 +105,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "2",
       occupants: "4-6"
     },
-    image: "https://example.com/image5.jpg",
+    image: "https://cf.bstatic.com/xdata/images/hotel/max1024x768/295090917.jpg?k=d17621b71b0eaa0c7a37d8d8d02d33896cef75145f61e7d96d296d88375a7d39&o=",
     discount: "20"
   },
   {
@@ -123,7 +123,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "4",
       occupants: "8-10"
     },
-    image: "https://example.com/image6.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBAZHt5DoI0m3aZbrAle8WpmsGfyeIFyESfA&s",
     discount: ""
   },
   {
@@ -141,7 +141,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "4-5"
     },
-    image: "https://example.com/image7.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmlFPsLhoBC1ka68w1WDiIWMEDQ0k9UctMHg&s",
     discount: "10"
   },
   {
@@ -159,7 +159,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "5-6"
     },
-    image: "https://example.com/image8.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq7zb8ku99XJBTzCcZvP81mjlV8jF_CRoRdw&s",
     discount: "25"
   },
   {
@@ -177,7 +177,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "1",
       occupants: "2-3"
     },
-    image: "https://example.com/image9.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSznleGQYDAApAE4SJKpqv4e59hL7vZxNYSJA&s",
     discount: ""
   },
   {
@@ -195,7 +195,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "2",
       occupants: "5-7"
     },
-    image: "https://example.com/image10.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU2839RAreho2CPGZtltDQyy_4qWyjN1oaOA&s",
     discount: "40"
   },
   {
@@ -213,7 +213,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "4",
       occupants: "6-8"
     },
-    image: "https://example.com/image11.jpg",
+    image: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/b0/23/2b/caption.jpg?w=1200&h=-1&s=1",
     discount: "50"
   },
   {
@@ -231,7 +231,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "4-6"
     },
-    image: "https://example.com/image12.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrAeDGWQnPA2JZ6B8ZCdHsa2XtR1kEMiUSiQ&s",
     discount: ""
   },
   {
@@ -249,7 +249,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "2",
       occupants: "2-4"
     },
-    image: "https://example.com/image13.jpg",
+    image: "https://modernvillasco.com/wp-content/uploads/2024/05/designing-villa-7.jpg",
     discount: "35"
   },
   {
@@ -267,7 +267,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "1",
       occupants: "2"
     },
-    image: "https://example.com/image14.jpg",
+    image: "https://www.garofoli.com/wp-content/uploads/2023/10/total-look-garofoli-villa-nelle-marche.jpg",
     discount: ""
   },
   {
@@ -285,7 +285,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "4",
       occupants: "6-8"
     },
-    image: "https://example.com/image15.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSpEJOT9EYMrZjyYLyUok_OMiZjoOjL_eD5g&s",
     discount: "20"
   },
   {
@@ -303,7 +303,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "1",
       occupants: "2-4"
     },
-    image: "https://example.com/image16.jpg",
+    image: "https://res.cloudinary.com/dw4e01qx8/f_auto,q_auto/images/l6pvrgxnrxwjfh5qetqb",
     discount: "25"
   },
   {
@@ -321,7 +321,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "6-8"
     },
-    image: "https://example.com/image17.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ76UT12CyQkOmq2E82IXymbDdo984MeolCbw&s",
     discount: "30"
   },
   {
@@ -339,7 +339,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "4-5"
     },
-    image: "https://example.com/image18.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5znksdmvsu1_nenmZsJSF6q942Xl4dBA9TQ&s",
     discount: ""
   },
   {
@@ -357,7 +357,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "5",
       occupants: "8-10"
     },
-    image: "https://example.com/image19.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpWvBp5wflr5Ziz98hejNevlnxOCP1jyf98w&s",
     discount: "60"
   },
   {
@@ -375,7 +375,10 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "4-5"
     },
-    image: "https://example.com/image20.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu4XCPj5N7GXcd1xkqAsKQcj9A0kwRkWBDTg&s",
     discount: ""
   }
 ];
+
+export const FILTERS = PROPERTYLISTINGSAMPLE.flatMap(card => card.category.flatMap(item => item))
+export const HERO_BG = "/assets/home.jpg"

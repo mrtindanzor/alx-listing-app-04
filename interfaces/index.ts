@@ -34,3 +34,5 @@ export interface PropertyProps {
   image: string;
   discount: string;
 }
+
+export type PropertyCardProps = Pick<PropertyProps, "name" | "rating" | "price" | "image"> 
