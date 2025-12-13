@@ -36,3 +36,11 @@ export interface PropertyProps {
 }
 
 export type PropertyCardProps = Pick<PropertyProps, "name" | "rating" | "price" | "image"> 
+
+export type BookingDetailsProps = {
+    propertyName: string,
+    price: number,
+    bookingFee: number,
+    totalNights: number,
+    startDate: string
+  };
