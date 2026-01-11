@@ -44,3 +44,14 @@ export type BookingDetailsProps = {
     totalNights: number,
     startDate: string
   };
+
+  export type Review = {
+    avatar: string
+    name: string
+    rating: number
+    comment: string
+  }
+
+  export type ReviewSectionProps = {
+    propertyId: string | number
+  }
